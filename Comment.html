@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Comment</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="page-card">
+    <nav class="tabs" aria-label="Main navigation">
+      <a href="./index.html">First page</a>
+      <a href="./page2.html">Second page</a>
+      <a href="./about.html">About Me</a>
+      <a href="./comment.html" aria-current="page">Comment</a>
+    </nav>
+
+    <h1>Comment</h1>
+    <p id="currentTime" aria-live="polite"></p>
+    <section class="comment-section" aria-labelledby="commentsHeading">
+      <h2 id="commentsHeading">Leave a comment</h2>
+      <form class="comment-form" id="commentForm" action="./comment.html" method="get">
+        <label for="commentName">Your name</label>
+        <input id="commentName" type="text" placeholder="Your name" maxlength="40" required>
+        <label for="commentInput">Your comment</label>
+        <textarea id="commentInput" placeholder="Write a comment..." required></textarea>
+        <button class="fish-button" type="submit">Post comment</button>
+      </form>
+      <ul class="comment-list" id="commentList" aria-label="Comments" aria-live="polite"></ul>
+    </section>
+    <script src="script.js"></script>
+  </main>
+</body>
+</html>
